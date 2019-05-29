@@ -4,7 +4,7 @@
 
 **Issues addressed:** "No two children are the same". Some learn quickly; others are slow. How do we assess the developmental needs of the individual children? The Pradigi App provides learning content in the form of videos and games which are the same for every child. We need to find ways to make learning "relevant, authentic, and valuable" in a child’s lives. This can be done if we can interpret the comprehension level of students to the same video by analyzing their non-verbal communication like facial expressions etc.
 
-**Tech Needs: **
+**Tech Needs:**
 
 <table>
   <tr>
