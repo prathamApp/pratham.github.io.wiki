@@ -4,7 +4,7 @@
 
 **Issues addressed:** Accurate perception and production of the ranging aspects of prosody are a significant component of successful social communication. The need for trained evaluators for the same puts a limit on the number of children that can be evaluated. Without a diagnostic evaluation, it is difficult for teachers to provide learning content according to the child’s need.
 
-**Tech Needs:** A list of technology know-how or clear projects.
+**Tech Needs:**
 
 <table>
   <tr>
